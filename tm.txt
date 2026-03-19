@@ -1,0 +1,5 @@
+This is a sample text
+The sum is 40
+last name: sheila
+score: 85
+Budget 100.0

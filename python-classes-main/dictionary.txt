@@ -1,0 +1,2 @@
+dict_items([('name', 'Sheila Wawira'), ('age', 20), ('Reg_NO', 'bscit-05-0786/2023'), ('bank balance', 25000000), ('DoB', '21st October 2004')])
+{'name': 'Sheila Wawira', 'age': 20, 'Reg_NO': 'bscit-05-0786/2023', 'bank balance': 25000000, 'DoB': '21st October 2004'}
